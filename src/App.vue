@@ -243,6 +243,7 @@ export default {
        pages:[
     ['CRM','/dashboard/CRM' ],
     ['Logistics','/dashboard/Logistics'],
+    ['eCommerce','/dashboard/Ecom']
   ],
     };
   },

@@ -15,6 +15,9 @@ const routes = [
       {path:'CRM',component:()=>import('@/views/CrmView.vue')
       },
       {path:'Logistics',component:()=>import('@/views/LogisticView.vue')
+      },
+      {
+        path:'Ecom',component:()=>import('@/views/EcomView.vue')
       }
     ]
   },
